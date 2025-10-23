@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">myprofile</string>
+    <string name="profile_name">Имя: Софа</string>
+    <string name="profile_age">Возраст: 18</string>
+    <string name="profile_specialization">Специализация: Веб-разработчик</string>
+    <string name="tab_photos">Фото</string>
+    <string name="tab_projects">Проекты</string>
+    <string name="tab_achievements">Достижения</string>
+
+    <string name="education_title">Образование: Основное общее образование - МБОУ БГО СОШ №4. На данный момент обучаюсь на 3 курсе в БТПИТ по специальности "Информационные системы и программирование"</string>
+</resources>
